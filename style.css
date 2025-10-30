@@ -1,0 +1,111 @@
+* {   
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #53595f, #eef2f3);
+  margin: 0; 
+}
+
+.container {
+  text-align: center;
+  background: white;
+  width: 400px;
+  padding-top: 32px;       
+  padding-bottom: 32px;   
+  padding-left: 40px;      
+  padding-right: 40px;
+  border-radius: 20px;
+  border: 2px solid black;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  animation: pulse 0.7s ease-in-out;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-family: "Mirador", serif;
+  
+
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+  justify-content: center;
+  margin: 1.5rem  auto;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: #f8f8f8;
+  border-radius: 12px;
+  border: 0.5px solid black;
+  font-size: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+  user-select: none;
+}
+
+.cell:hover {
+  background: #e6f0ff;
+  transform: scale(1.05);
+}
+
+.winner {
+  background: #d4edda;
+  color: #155724;
+}
+
+#status {
+  margin-top: 1rem;
+  font-weight: 1000;
+  color: #333;
+  transition: all 0.3s ease-in-out;
+  font-family: "Crimson Text", serif;
+  font-size: 20px;
+}
+
+.fade {
+  opacity: 0.4;
+}
+
+button {
+  background: #787d83;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  margin-top: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #000000;
+}
+
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
